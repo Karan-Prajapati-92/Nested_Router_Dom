@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+ 
+
+h1,
+h4 {
+  display: flex;
+  justify-content: center;
+  font-size: 60px;
+}
