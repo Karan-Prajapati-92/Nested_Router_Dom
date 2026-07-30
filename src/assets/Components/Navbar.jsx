@@ -26,10 +26,10 @@ const Navbar = () => {
         </Link>
 
         <Link
-          to="/contact"
+          to="/product"
           className="text-xl font-bold hover:text-yellow-300 transition"
         >
-          Contact
+          Product
         </Link>
       </div>
     </div>

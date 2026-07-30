@@ -5,7 +5,7 @@ import { Route, Routes } from "react-router-dom";
 import Home from "./assets/Components/Home";
 import About from "./assets/Components/About";
 
-import Contact from "./assets/Components/Contact";
+import Product from "./assets/Components/Product";
 
 import NotFound from "./assets/Components/NotFound";
 import Men from "./assets/Components/Men";
@@ -20,7 +20,7 @@ const App = () => {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />}>
+          <Route path="/product" element={<Product />}>
             <Route path="men" element={<Men />} />
             <Route path="women" element={<Women />} />
           </Route>
